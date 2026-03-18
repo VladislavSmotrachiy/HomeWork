@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AspShopMVP")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+48f9d586b720b13f5c651c13eabac7b5115db1f3")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+356c931dd866bf3325a87d40ee73e46176adc1d9")]
 [assembly: System.Reflection.AssemblyProductAttribute("AspShopMVP")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AspShopMVP")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

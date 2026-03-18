@@ -1,0 +1,26 @@
+# Результаты сборки (компиляции)
+[Bb]in/
+[Oo]bj/
+
+# Файлы настроек Visual Studio и VS Code
+.vs/
+.vscode/
+*.user
+*.userosscache
+*.sln.docstates
+
+# Файлы Rider и других IDE
+.idea/
+*.sln.iml
+
+# Пакеты NuGet
+packages/
+*.nuget.props
+*.nuget.targets
+
+# Системные файлы macOS
+.DS_Store
+
+# Логи и временные файлы
+*.log
+TestResults/
