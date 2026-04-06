@@ -47,5 +47,23 @@ namespace AspShopMVP.Service.ProductService
         {
             return products.Where(p => p.IsDelete == false).ToList();
         }
+
+        public Product TryGetById(Guid id)
+        {
+            return products.FirstOrDefault(p => p.ID == id);
+
+        }
+
+        public void Create( Product product)
+        {
+            products.Add(product);
+        }
+
+         public void UpDate(Product product, Guid id)
+        {
+            
+        }
+
+        
     }
 }

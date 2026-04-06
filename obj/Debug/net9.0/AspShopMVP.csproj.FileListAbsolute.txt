@@ -33,3 +33,4 @@
 /Users/vladislavnikitenkov/HomeWork/AspShopMVP/obj/Debug/net9.0/AspShopMVP.pdb
 /Users/vladislavnikitenkov/HomeWork/AspShopMVP/obj/Debug/net9.0/AspShopMVP.genruntimeconfig.cache
 /Users/vladislavnikitenkov/HomeWork/AspShopMVP/obj/Debug/net9.0/ref/AspShopMVP.dll
+/Users/vladislavnikitenkov/HomeWork/AspShopMVP/obj/Debug/net9.0/AspShopMVP.sourcelink.json
