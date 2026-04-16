@@ -20,6 +20,10 @@ namespace AspShopMVP.Models
 
          public bool IsDelete { get; set; } = false;
 
+         Product() {
+            ID = Guid.NewGuid();
+        }
+
 
 
     }

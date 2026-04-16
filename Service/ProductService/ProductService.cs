@@ -11,7 +11,7 @@ namespace AspShopMVP.Service.ProductService
         private List<Product> products = new List<Product>
     {
 
-        new Product
+        Product
 
         {
             ID = Guid.NewGuid(),
@@ -21,7 +21,7 @@ namespace AspShopMVP.Service.ProductService
             Image = "Image1"
             },
 
-        new Product
+        Product
 
         {
             ID = Guid.NewGuid(),
@@ -31,7 +31,7 @@ namespace AspShopMVP.Service.ProductService
             Image = "Image2"
             },
 
-        new Product
+         Product
 
         {
 

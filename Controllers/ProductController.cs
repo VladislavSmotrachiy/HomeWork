@@ -42,7 +42,7 @@ namespace AspShopMVP.Controllers
         public IActionResult Create(Product product)
         {
            productService.Create(product);
-           return  Ok(product);
+           return  Ok("Продукт добавлен");
         }
 
 
